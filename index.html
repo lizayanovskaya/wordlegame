@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordle</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" rel="stylesheet"/>
+</head>
+<body>
+    <h1>Играем в Wordle</h1>
+
+    <div id="game-board"></div>
+
+    <!-- Кнопка перезапуска без inline-стилей -->
+        <div class="button-container">
+            <button id="restart-button">Новая игра</button>
+        </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <script src="script.js"></script>
+    <!-- Скрипт для проверки -->
+    <script>
+       console.log('Страница загружена, кнопка:', document.getElementById('restart-button'));
+    </script>
+</body>
+</html>

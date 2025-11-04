@@ -1,0 +1,78 @@
+/* заголовок страницы */
+h1 {
+ text-align: center;
+ font-family: 'Arial Black', sans-serif;
+ font-size: 2.5rem;
+ font-weight: bold;
+ color: #4b0082;
+}
+
+/* стиль для всей доски */
+#game-board {
+  /* делаем выравнивание всех элементов по центру */
+  display: flex;
+  align-items: center;
+  /* добавляем выравнивание по вертикали */
+  flex-direction: column;
+}
+
+/* стиль для строки */
+.letter-row {
+  /* каждая клетка пусть будет в своём отдельном контейнере */
+  display: flex;
+}
+
+/* стиль для клетки */
+.letter-box {
+  /* рисуем границу */
+  border: 2px solid black;
+  border-radius: 4px;
+  /* добавляем отступы */
+  margin: 2px;
+  /* размер шрифта */
+  font-size: 2.5rem;
+  font-weight: 500;
+  /* высота и ширина клетки */
+  height: 3rem;
+  width: 3rem;
+  /* выравниваем содержимое по центру */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* делаем все буквы большими */
+  text-transform: uppercase;
+  font-family: 'Arial', monospace;
+}
+
+/* добавляем жирную обводку у заполненных клеток */
+.filled-box {
+  border: 3px solid black;
+}
+
+/* Стили для контейнера кнопки */
+.button-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Стили для кнопки перезапуска */
+#restart-button {
+    background: #4b0082;
+    color: white;
+    border:  none;
+    padding: 12px 24px;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* или градиентный фон */
+body {
+    background: linear-gradient(135deg, #fc74fd 0%, #fbedfc 100%);
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+}
